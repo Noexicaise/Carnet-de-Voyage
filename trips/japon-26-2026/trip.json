@@ -1,0 +1,13 @@
+{
+  "preset": "japan",
+  "title": "Japon '26",
+  "destinationLabel": "Japon",
+  "icon": "🏔️",
+  "timezone": "Asia/Tokyo",
+  "map": {
+    "mode": "auto"
+  },
+  "home": {
+    "timezone": "Europe/Brussels"
+  }
+}

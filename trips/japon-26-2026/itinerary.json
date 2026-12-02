@@ -1,0 +1,69 @@
+[
+  {
+    "etape": "Étape 1",
+    "short": "Japon",
+    "icon": "🧭",
+    "days": [
+      {"iso": "2026-10-15", "title": "Jour 1",
+       "items": [
+       ]},
+      {"iso": "2026-10-16", "title": "Jour 2",
+       "items": [
+       ]},
+      {"iso": "2026-10-17", "title": "Jour 3",
+       "items": [
+       ]},
+      {"iso": "2026-10-18", "title": "Jour 4",
+       "items": [
+       ]},
+      {"iso": "2026-10-19", "title": "Jour 5",
+       "items": [
+       ]},
+      {"iso": "2026-10-20", "title": "Jour 6",
+       "items": [
+       ]},
+      {"iso": "2026-10-21", "title": "Jour 7",
+       "items": [
+       ]},
+      {"iso": "2026-10-22", "title": "Jour 8",
+       "items": [
+       ]},
+      {"iso": "2026-10-23", "title": "Jour 9",
+       "items": [
+       ]},
+      {"iso": "2026-10-24", "title": "Jour 10",
+       "items": [
+       ]},
+      {"iso": "2026-10-25", "title": "Jour 11",
+       "items": [
+       ]},
+      {"iso": "2026-10-26", "title": "Jour 12",
+       "items": [
+       ]},
+      {"iso": "2026-10-27", "title": "Jour 13",
+       "items": [
+       ]},
+      {"iso": "2026-10-28", "title": "Jour 14",
+       "items": [
+       ]},
+      {"iso": "2026-10-29", "title": "Jour 15",
+       "items": [
+       ]},
+      {"iso": "2026-10-30", "title": "Jour 16",
+       "items": [
+       ]},
+      {"iso": "2026-10-31", "title": "Jour 17",
+       "items": [
+       ]},
+      {"iso": "2026-11-01", "title": "Jour 18",
+       "items": [
+       ]},
+      {"iso": "2026-11-02", "title": "Jour 19",
+       "items": [
+       ]},
+      {"iso": "2026-11-03", "title": "Jour 20",
+       "items": [
+       ]}
+    ]
+  }
+]
