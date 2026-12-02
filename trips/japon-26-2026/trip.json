@@ -5,9 +5,42 @@
   "icon": "🏔️",
   "timezone": "Asia/Tokyo",
   "map": {
-    "mode": "auto"
+    "mode": "osm",
+    "places": [
+      {
+        "label": "Osaka",
+        "lat": 34.69376,
+        "lon": 135.50145,
+        "e": 0
+      },
+      {
+        "label": "Kyoto",
+        "lat": 35.01158,
+        "lon": 135.76814,
+        "e": 1
+      },
+      {
+        "label": "Hiroshima",
+        "lat": 34.39172,
+        "lon": 132.45176,
+        "e": 2
+      },
+      {
+        "label": "Hakone",
+        "lat": 35.23237,
+        "lon": 139.10688,
+        "e": 3
+      },
+      {
+        "label": "Tokyo",
+        "lat": 35.67686,
+        "lon": 139.76389,
+        "e": 4
+      }
+    ]
   },
   "home": {
-    "timezone": "Europe/Brussels"
+    "timezone": "Europe/Brussels",
+    "label": "Bruxelles"
   }
 }
