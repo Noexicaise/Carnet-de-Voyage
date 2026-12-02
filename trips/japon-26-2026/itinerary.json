@@ -1,67 +1,97 @@
 [
   {
     "etape": "Étape 1",
-    "short": "Japon",
-    "icon": "🧭",
+    "icon": "🏯 Osaka & sensations",
+    "lat": 49.25553,
+    "lon": 4.02888,
     "days": [
-      {"iso": "2026-10-15", "title": "Jour 1",
+      {"iso": "2026-10-16",
        "items": [
        ]},
-      {"iso": "2026-10-16", "title": "Jour 2",
+      {"iso": "2026-10-17", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-17", "title": "Jour 3",
+      {"iso": "2026-10-18", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-18", "title": "Jour 4",
+      {"iso": "2026-10-19", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-19", "title": "Jour 5",
+      {"iso": "2026-10-20", "title": "",
+       "items": [
+       ]}
+    ]
+  },
+  {
+    "etape": "Étape 2",
+    "icon": "⛩️ Kyoto & Nara",
+    "lat": 46.66872,
+    "lon": 6.50174,
+    "days": [
+      {"iso": "2026-10-21",
        "items": [
        ]},
-      {"iso": "2026-10-20", "title": "Jour 6",
+      {"iso": "2026-10-22", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-21", "title": "Jour 7",
+      {"iso": "2026-10-23", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-22", "title": "Jour 8",
+      {"iso": "2026-10-24", "title": "",
+       "items": [
+       ]}
+    ]
+  },
+  {
+    "etape": "Étape 3",
+    "icon": "🚲 Onomishi & Hiroshima",
+    "lat": 47.36477,
+    "lon": 0.84127,
+    "days": [
+      {"iso": "2026-10-25",
        "items": [
        ]},
-      {"iso": "2026-10-23", "title": "Jour 9",
+      {"iso": "2026-10-26", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-24", "title": "Jour 10",
+      {"iso": "2026-10-27", "title": "",
+       "items": [
+       ]}
+    ]
+  },
+  {
+    "etape": "Étape 4",
+    "icon": "🗻 Hakone & Mont Fuji",
+    "lat": 47.36431,
+    "lon": 0.84074,
+    "days": [
+      {"iso": "2026-10-28",
        "items": [
        ]},
-      {"iso": "2026-10-25", "title": "Jour 11",
+      {"iso": "2026-10-29", "title": "",
+       "items": [
+       ]}
+    ]
+  },
+  {
+    "etape": "Étape 5",
+    "icon": "🗼 Tokyo",
+    "lat": 47.36446,
+    "lon": 0.83955,
+    "days": [
+      {"iso": "2026-10-30",
        "items": [
        ]},
-      {"iso": "2026-10-26", "title": "Jour 12",
+      {"iso": "2026-10-31", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-27", "title": "Jour 13",
+      {"iso": "2026-11-01", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-28", "title": "Jour 14",
+      {"iso": "2026-11-02", "title": "",
        "items": [
        ]},
-      {"iso": "2026-10-29", "title": "Jour 15",
-       "items": [
-       ]},
-      {"iso": "2026-10-30", "title": "Jour 16",
-       "items": [
-       ]},
-      {"iso": "2026-10-31", "title": "Jour 17",
-       "items": [
-       ]},
-      {"iso": "2026-11-01", "title": "Jour 18",
-       "items": [
-       ]},
-      {"iso": "2026-11-02", "title": "Jour 19",
-       "items": [
-       ]},
-      {"iso": "2026-11-03", "title": "Jour 20",
+      {"iso": "2026-11-03", "title": "",
        "items": [
        ]}
     ]
